@@ -45,13 +45,19 @@ IT24M_Nhom01_DuBaoGiaNha/
 
 ## 🤖 Kết quả so sánh mô hình (SV2 cập nhật ở Tuần 2)
 
-| Nhóm thuật toán | Mô hình | RMSE | MAE | R² |
+Đánh giá công bằng trên cùng tập Test (**15.382 căn nhà**, chia 80/20 với `random_state=42` trước khi tiền xử lý, loại bỏ hoàn toàn `don_gia_trieu_m2`):
+
+| Nhóm thuật toán | Mô hình | RMSE (tỷ VNĐ) | MAE (tỷ VNĐ) | R² |
 | :--- | :--- | :---: | :---: | :---: |
-| Kinh điển (CLO2) | Linear Regression | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* |
-| Kinh điển (CLO2) | Ridge Regression | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* |
-| Kinh điển (CLO2) | Decision Tree Regressor | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* |
-| Hiện đại (CLO3) | Random Forest (GridSearchCV) | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* |
-| Hiện đại (CLO3) | Gradient Boosting Regressor | *(Đang cập nhật)* | *(Đang cập nhật)* | *(Đang cập nhật)* |
+| **Hiện đại (CLO3)** | **Gradient Boosting Regressor** *(Tốt nhất)* | **1.6961** | **1.0532** | **0.6073** |
+| Hiện đại (CLO3) | Random Forest (GridSearchCV) | 1.7136 | 1.0524 | 0.5992 |
+| Kinh điển (CLO2) | Decision Tree Regressor | 1.8115 | 1.1036 | 0.5521 |
+| Kinh điển (CLO2) | Ridge Regression | 1.8257 | 1.1682 | 0.5451 |
+| Kinh điển (CLO2) | Linear Regression | 1.8258 | 1.1684 | 0.5450 |
+
+* **Mô hình được đóng gói (`models/best_pipeline.joblib`, ~0.19 MB):** `Pipeline` gồm `ColumnTransformer` + `GradientBoostingRegressor(n_estimators=150, max_depth=5, random_state=42)`.
+* **Tham số tối ưu của Random Forest (`GridSearchCV`, `cv=3`):** `n_estimators=150`, `max_depth=15`, `min_samples_leaf=5` (`R²` CV trung bình = `0.5974`).
+* **Thông số bàn giao cho SV3 (Web Streamlit):** Dùng `MAE = 1.0532` tỷ VNĐ để hiển thị khoảng giá dự báo $\hat{y} \pm 1.0532$ tỷ VNĐ; chỉ cần gọi trực tiếp `pipeline.predict(df)` với 8 cột đầu vào (`quan`, `loai_hinh`, `phap_ly`, `dien_tich`, `so_tang`, `so_phong_ngu`, `mat_tien`, `dien_tich_su_dung`).
 
 ---
 
