@@ -1,7 +1,7 @@
-# 🏡 DT01: Dự Báo Giá Nhà Đắk Lắk & Giải Thích Yếu Tố Ảnh Hưởng
+# 🏡 DT01: Dự Báo Giá Nhà Hà Nội & Giải Thích Yếu Tố Ảnh Hưởng
 
 Đồ án cuối kỳ môn **Học máy (Machine Learning)** — Lớp **IT24M** (**Nhóm 01**).  
-Dự án xây dựng mô hình hồi quy dự đoán giá nhà tại Đák Lắk từ dữ liệu thực tế, giải thích các yếu tố tác động đến giá bán (Feature Importance) và đóng gói thành ứng dụng Web Demo bằng Streamlit.
+Dự án xây dựng mô hình hồi quy dự đoán giá nhà tại Hà Nội từ dữ liệu thực tế, giải thích các yếu tố tác động đến giá bán (Feature Importance) và đóng gói thành ứng dụng Web Demo bằng Streamlit.
 
 ---
 
