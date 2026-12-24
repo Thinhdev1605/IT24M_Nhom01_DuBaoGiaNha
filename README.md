@@ -76,4 +76,5 @@ streamlit run app.py
 ```
 
 ### 📷 Ảnh chụp màn hình Demo
-*(SV3 bổ sung ảnh giao diện nhập liệu, kết quả dự báo, biểu đồ Feature Importance và biểu đồ so sánh giá các quận ở Tuần 3)*
+<img width="1899" height="933" alt="image" src="https://github.com/user-attachments/assets/f0638e65-6c1c-4fb1-9be9-7141b6768275" />
+
