@@ -65,7 +65,7 @@ IT24M_Nhom01_DuBaoGiaNha/
 
 ```bash
 # 1. Clone dự án về máy
-git clone [https://github.com/Thinhdev1605/IT24M_Nhom01_DuBaoGiaNha.git](https://github.com/Thinhdev1605/IT24M_Nhom01_DuBaoGiaNha.git)
+git clone https://github.com/Thinhdev1605/IT24M_Nhom01_DuBaoGiaNha.git
 cd IT24M_Nhom01_DuBaoGiaNha
 
 # 2. Cài đặt các thư viện cần thiết
