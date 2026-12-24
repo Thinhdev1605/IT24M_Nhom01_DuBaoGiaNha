@@ -76,5 +76,7 @@ streamlit run app.py
 ```
 
 ### 📷 Ảnh chụp màn hình Demo
+<img width="1912" height="906" alt="image" src="https://github.com/user-attachments/assets/f718ab48-0f93-4842-a87d-b6303b5e6f16" />
+
 <img width="1899" height="933" alt="image" src="https://github.com/user-attachments/assets/f0638e65-6c1c-4fb1-9be9-7141b6768275" />
 
